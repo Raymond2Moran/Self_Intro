@@ -13,11 +13,15 @@ Projects in development for PharmaSUG 2027, focusing on SAS programming, analysi
 
 ### SAS ADaM Core Dataset Skills
 
+**Abstract accepted**
+
 Agent skills for developing and checking ADaM datasets in SAS using approved study specifications. The ADSL-first workflow covers ADSL, ADLB, ADVS, ADAE, and ADCM, with derivation traceability, independent QC expectations, and a worked synthetic study example.
 
 [View the SAS ADaM Core Dataset Skills repository](https://github.com/Raymond2Moran/pharmasug_27_pharmaskills)
 
 ### Robust Covariate Adjustment under CAR in SAS
+
+**Abstract accepted**
 
 A SAS Viya research implementation of continuous-outcome augmented inverse probability weighting (AIPW), joint calibration, CAR variance estimation, and treatment contrasts. The repository includes analysis workflows, documentation, and comparisons against RobinCar 1.2.0.
 
